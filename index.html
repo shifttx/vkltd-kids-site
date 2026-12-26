@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ВК — детская радость, игрушка и сладость! | Оптовые поставки детских сладостей</title>
+  <meta name="description" content="ООО «ВК» (vkltd.ru) — импортер детских кондитерских изделий импульсного спроса и игрушек с 1992 года. Бренды Кислошок, Джелли Велли, Easy Gummy, Tatuaga, Мармеланч, МозгоШок, Игрухи-Приколюхи." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&family=Rubik:wght@400;500;600;700&family=Shantell+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Confetti Canvas -->
+  <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+  <!-- Top Playful Ticker Bar -->
+  <div class="top-ribbon">
+    <div class="container top-ribbon__inner">
+      <span class="top-ribbon__item">🍬 Импортер детских кондитерских изделий импульсного спроса с 1992 года</span>
+      <span class="top-ribbon__sep" aria-hidden="true">•</span>
+      <span class="top-ribbon__item">🚚 Отгрузка по России и странам СНГ</span>
+      <span class="top-ribbon__sep" aria-hidden="true">•</span>
+      <span class="top-ribbon__item">⏰ Пн–Пт 9:00–18:00 МСК</span>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Header -->
+  <header class="site-header" id="top">
+    <div class="container header-pill">
+      <a href="#top" class="brand-logo" id="logo-confetti" aria-label="ВК — на главную">
+        <span class="brand-logo__badge" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="44" height="44" fill="none">
+            <rect x="4" y="4" width="56" height="56" rx="18" fill="#FF4D79" stroke="#1F1A38" stroke-width="4" />
+            <circle cx="16" cy="16" r="5" fill="#FFD43B" opacity="0.9" />
+            <circle cx="50" cy="14" r="3.5" fill="#74E354" />
+            <text x="32" y="40" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="900" font-size="26" fill="#FFFFFF">ВК</text>
+            <path d="M22 47 C27 52, 37 52, 42 47" stroke="#FFD43B" stroke-width="3.5" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span class="brand-logo__text">
+          <strong>ООО «ВК»</strong>
+          <small>игрушка и сладость!</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#categories">Категории</a>
+        <a href="#brands">Бренды</a>
+        <a href="#hits">Хиты</a>
+        <a href="#wholesale">Оптовикам</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="http://shop.vkltd.ru/" target="_blank" rel="noopener noreferrer" class="btn btn--sky btn--sm">
+          <span>🔐 Личный кабинет</span>
+        </a>
+        <a href="#request" class="btn btn--pink btn--sm desktop-only">
+          <span>Прайс-лист</span>
+        </a>
+        <button class="burger-btn" id="burger-btn" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu Drawer -->
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <div class="container mobile-nav__inner">
+        <a href="#categories" class="mobile-nav__link">🍭 12 категорий сладостей</a>
+        <a href="#brands" class="mobile-nav__link">✨ Наши 8 брендов</a>
+        <a href="#hits" class="mobile-nav__link">🔥 Суперхиты на полках</a>
+        <a href="#wholesale" class="mobile-nav__link">📦 Условия оптовикам</a>
+        <a href="#contacts" class="mobile-nav__link">📞 Контакты и каналы</a>
+        <div class="mobile-nav__cta">
+          <a href="#request" class="btn btn--pink btn--full">Запросить оптовый прайс</a>
+          <a href="http://shop.vkltd.ru/" target="_blank" rel="noopener noreferrer" class="btn btn--sky btn--full">🔐 Личный кабинет (shop.vkltd.ru)</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <!-- Floating Decorative SVGs -->
+      <div class="hero-decor" aria-hidden="true">
+        <svg class="float-shape float-shape--1" viewBox="0 0 60 60" width="54" height="54">
+          <path d="M30 4 L36 22 L55 24 L40 36 L45 55 L30 44 L15 55 L20 36 L5 24 L24 22 Z" fill="#FFD43B" stroke="#1F1A38" stroke-width="3.5" stroke-linejoin="round" />
+        </svg>
+        <svg class="float-shape float-shape--2" viewBox="0 0 70 46" width="66" height="44">
+          <ellipse cx="35" cy="23" rx="20" ry="15" fill="#FF4D79" stroke="#1F1A38" stroke-width="3.5" />
+          <polygon points="15,23 3,12 3,34" fill="#FF922B" stroke="#1F1A38" stroke-width="3.5" stroke-linejoin="round" />
+          <polygon points="55,23 67,12 67,34" fill="#FF922B" stroke="#1F1A38" stroke-width="3.5" stroke-linejoin="round" />
+          <path d="M27 16 Q35 23 27 30" stroke="#FFF9F0" stroke-width="3" fill="none" stroke-linecap="round" />
+          <path d="M38 14 Q46 23 38 32" stroke="#FFF9F0" stroke-width="3" fill="none" stroke-linecap="round" />
+        </svg>
+        <svg class="float-shape float-shape--3" viewBox="0 0 56 56" width="46" height="46">
+          <circle cx="28" cy="28" r="20" fill="#74E354" stroke="#1F1A38" stroke-width="3.5" />
+          <circle cx="21" cy="24" r="3" fill="#1F1A38" />
+          <circle cx="35" cy="24" r="3" fill="#1F1A38" />
+          <path d="M20 32 Q28 40 36 32" stroke="#1F1A38" stroke-width="3.2" fill="none" stroke-linecap="round" />
+        </svg>
+      </div>
+
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <div class="sticker-tag sticker-tag--lemon">
+            <span>🌈 Детская радость в каждой упаковке!</span>
+          </div>
+
+          <h1 class="hero__title">
+            ВК — <span class="highlight highlight--pink">детская радость</span>,<br />
+            <span class="highlight highlight--sky">игрушка</span> и <span class="highlight highlight--lime">сладость!</span>
+          </h1>
+
+          <p class="hero__subtitle">
+            Импортер детских кондитерских изделий импульсного спроса. Необычные кислые конфеты, сочный мармелад, фруктовое желе, зефир и любимые сладости с игрушками — оптом по всей России и СНГ.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#request" class="btn btn--pink btn--lg">
+              <span>🎁 Запросить оптовый прайс</span>
+            </a>
+            <a href="#brands" class="btn btn--lemon btn--lg">
+              <span>🍬 Смотреть бренды</span>
+            </a>
+          </div>
+
+          <div class="hero__stats">
+            <div class="stat-pill stat-pill--sky">
+              <strong>30+ лет</strong>
+              <span>дарим радость детям</span>
+            </div>
+            <div class="stat-pill stat-pill--pink">
+              <strong>12 категорий</strong>
+              <span>сладостей и игрушек</span>
+            </div>
+            <div class="stat-pill stat-pill--lime">
+              <strong>8 брендов</strong>
+              <span>хиты прикассовой зоны</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero-card">
+            <img src="assets/hero-candy-world.jpg" alt="Разноцветные детские сладости, леденцы, мармелад и игрушки-сюрпризы от компании ВК" class="hero-card__img" />
+            <div class="floating-badge floating-badge--top">
+              <span>🔥 Супер-импульс у кассы!</span>
+            </div>
+            <div class="floating-badge floating-badge--bottom">
+              <span>📦 Опт от 80 000 ₽</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WAVY DIVIDER: Cream -> Sky Blue -->
+    <div class="wave-divider wave-divider--sky" aria-hidden="true">
+      <svg viewBox="0 0 1440 90" preserveAspectRatio="none">
+        <path d="M0,45 C120,90 240,0 360,45 C480,90 600,0 720,45 C840,90 960,0 1080,45 C1200,90 1320,0 1440,45 L1440,90 L0,90 Z" fill="#E3F8FF" />
+        <path d="M0,45 C120,90 240,0 360,45 C480,90 600,0 720,45 C840,90 960,0 1080,45 C1200,90 1320,0 1440,45" fill="none" stroke="#1F1A38" stroke-width="4" />
+      </svg>
+    </div>
+
+    <!-- 12 CATEGORIES SECTION -->
+    <section class="section section--sky" id="categories">
+      <div class="container">
+        <div class="section-head">
+          <span class="sticker-tag sticker-tag--white">🍭 Наш вкусный ассортимент</span>
+          <h2>12 категорий детских сладостей и игрушек</h2>
+          <p>Нажмите на любую категорию, чтобы увидеть подробности и подходящие бренды ООО «ВК»</p>
+        </div>
+
+        <div class="categories-grid" id="categories-grid" role="tablist" aria-label="Категории продукции">
+          <!-- Populated dynamically by app.js for clean interactivity -->
+        </div>
+
+        <div class="category-spotlight" id="category-spotlight" aria-live="polite">
+          <!-- Interactive detail card updates when user clicks a category -->
+        </div>
+      </div>
+    </section>
+
+    <!-- WAVY DIVIDER: Sky Blue -> Warm Cream -->
+    <div class="wave-divider wave-divider--cream-from-sky" aria-hidden="true">
+      <svg viewBox="0 0 1440 90" preserveAspectRatio="none">
+        <rect width="1440" height="90" fill="#E3F8FF" />
+        <path d="M0,45 C180,0 360,90 540,45 C720,0 900,90 1080,45 C1260,0 1350,70 1440,45 L1440,90 L0,90 Z" fill="#FFF9F0" />
+        <path d="M0,45 C180,0 360,90 540,45 C720,0 900,90 1080,45 C1260,0 1350,70 1440,45" fill="none" stroke="#1F1A38" stroke-width="4" />
+      </svg>
+    </div>
+
+    <!-- 8 SIGNATURE BRANDS SECTION -->
+    <section class="section section--cream" id="brands">
+      <div class="container">
+        <div class="section-head">
+          <span class="sticker-tag sticker-tag--pink">⭐ Фирменная коллекция</span>
+          <h2>Наши 8 любимых брендов</h2>
+          <p>Яркая упаковка, неожиданные форматы и вкусы, за которыми дети возвращаются снова и снова</p>
+        </div>
+
+        <div class="brands-filter-bar" id="brands-filter-bar">
+          <span class="filter-status" id="filter-status">Показаны все 8 брендов</span>
+          <button class="btn btn--white btn--xs" id="reset-filter-btn" hidden>Показать все бренды ✕</button>
+        </div>
+
+        <div class="brands-grid" id="brands-grid">
+          <!-- Populated dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- WAVY DIVIDER: Cream -> Sunny Lemon -->
+    <div class="wave-divider" aria-hidden="true">
+      <svg viewBox="0 0 1440 90" preserveAspectRatio="none">
+        <rect width="1440" height="90" fill="#FFF9F0" />
+        <path d="M0,40 C160,90 320,10 480,50 C640,90 800,10 960,50 C1120,90 1280,10 1440,40 L1440,90 L0,90 Z" fill="#FFF1B8" />
+        <path d="M0,40 C160,90 320,10 480,50 C640,90 800,10 960,50 C1120,90 1280,10 1440,40" fill="none" stroke="#1F1A38" stroke-width="4" />
+      </svg>
+    </div>
+
+    <!-- 4 FEATURED HITS SECTION -->
+    <section class="section section--lemon" id="hits">
+      <div class="container">
+        <div class="section-head">
+          <span class="sticker-tag sticker-tag--grape">🔥 Бестселлеры продаж</span>
+          <h2>Суперхиты на детских полках!</h2>
+          <p>Четыре яркие линейки, которые разлетаются первыми в любом магазине</p>
+        </div>
+
+        <div class="hits-grid">
+          <!-- Hit 1: Соломка 50 -->
+          <article class="hit-card hit-card--sky">
+            <div class="hit-card__media">
+              <img src="assets/hit-solomka.jpg" alt="Соломка 50 — разноцветные трубочки с кисло-сладкой пудрой" loading="lazy" />
+              <span class="hit-badge">⚡ Хит у кассы</span>
+            </div>
+            <div class="hit-card__body">
+              <h3>Соломка 50</h3>
+              <p>Разноцветные трубочки с фруктовой кисло-сладкой пудрой внутри! Весёлый формат, который обожают школьники и малыши.</p>
+              <div class="hit-card__footer">
+                <span class="chip">Пудра • Фрукты</span>
+                <button class="btn btn--sky btn--sm add-to-inquiry" data-brand="Соломка 50">В прайс-запрос +</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Hit 2: Игрухи-Приколюхи -->
+          <article class="hit-card hit-card--pink">
+            <div class="hit-card__media">
+              <img src="assets/hit-igruhi.jpg" alt="Игрухи-Приколюхи — сладости с игрушками и сюрпризами" loading="lazy" />
+              <span class="hit-badge">🎁 2 в 1: Игрушка + Сладость</span>
+            </div>
+            <div class="hit-card__body">
+              <h3>Игрухи-Приколюхи</h3>
+              <p>Озорные игрушки, сквиши, наклейки и весёлые сюрпризы в комплекте с вкусными конфетами. Дети с радостью собирают целые коллекции!</p>
+              <div class="hit-card__footer">
+                <span class="chip">Игрушки • Сюрпризы</span>
+                <button class="btn btn--pink btn--sm add-to-inquiry" data-brand="Игрухи-Приколюхи">В прайс-запрос +</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Hit 3: Язык Зомби -->
+          <article class="hit-card hit-card--lime">
+            <div class="hit-card__media">
+              <img src="assets/hit-zombie.jpg" alt="Язык Зомби — весёлые кислые конфеты, красящие язык" loading="lazy" />
+              <span class="hit-badge">😝 Красит язык!</span>
+            </div>
+            <div class="hit-card__body">
+              <h3>Язык Зомби</h3>
+              <p>Смешные озорные леденцы и кислые конфеты, которые превращают язык в ярко-синий, зелёный или ягодный — море детского смеха гарантировано!</p>
+              <div class="hit-card__footer">
+                <span class="chip">Леденцы • Прикол</span>
+                <button class="btn btn--lime btn--sm add-to-inquiry" data-brand="Язык Зомби">В прайс-запрос +</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Hit 4: Джелли Велли — Фури Мури -->
+          <article class="hit-card hit-card--grape">
+            <div class="hit-card__media">
+              <img src="assets/hit-jelly.jpg" alt="Джелли Велли — Фури Мури — фруктовые желе с весёлым котиком" loading="lazy" />
+              <span class="hit-badge">🐱 Милый хит</span>
+            </div>
+            <div class="hit-card__body">
+              <h3>Джелли Велли — Фури Мури</h3>
+              <p>Сочные фруктовые желешки с клубникой, манго, виноградом и апельсином в очаровательной упаковке с озорным котиком!</p>
+              <div class="hit-card__footer">
+                <span class="chip">Желе • Фруктовый микс</span>
+                <button class="btn btn--grape btn--sm add-to-inquiry" data-brand="Джелли Велли">В прайс-запрос +</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- WAVY DIVIDER: Lemon -> Soft Mint -->
+    <div class="wave-divider" aria-hidden="true">
+      <svg viewBox="0 0 1440 90" preserveAspectRatio="none">
+        <rect width="1440" height="90" fill="#FFF1B8" />
+        <path d="M0,50 C200,5 400,90 600,45 C800,0 1000,90 1200,45 C1320,20 1390,35 1440,45 L1440,90 L0,90 Z" fill="#E9FCEB" />
+        <path d="M0,50 C200,5 400,90 600,45 C800,0 1000,90 1200,45 C1320,20 1390,35 1440,45" fill="none" stroke="#1F1A38" stroke-width="4" />
+      </svg>
+    </div>
+
+    <!-- WHOLESALE CONDITIONS & INTERACTIVE PRICE REQUEST -->
+    <section class="section section--mint" id="wholesale">
+      <div class="container">
+        <div class="section-head">
+          <span class="sticker-tag sticker-tag--white">🤝 Для оптовых партнёров</span>
+          <h2>Сладкие условия для вашего бизнеса</h2>
+          <p>Прозрачные оптовые поставки для розничных сетей, магазинов у дома, маркетплейсов и дистрибьюторов</p>
+        </div>
+
+        <div class="terms-grid">
+          <div class="term-card">
+            <div class="term-card__icon term-card__icon--sky" aria-hidden="true">🚚</div>
+            <h3>Отгрузка по России и СНГ</h3>
+            <p>Оперативно собираем заказы и отправляем надёжными транспортными компаниями в любой регион России и страны СНГ.</p>
+          </div>
+          <div class="term-card">
+            <div class="term-card__icon term-card__icon--pink" aria-hidden="true">📦</div>
+            <h3>Минимальный заказ от 80 000 ₽</h3>
+            <p>Удобная сумма для старта и тестирования самых востребованных детских хитов в вашей торговой точке.</p>
+          </div>
+          <div class="term-card">
+            <div class="term-card__icon term-card__icon--lemon" aria-hidden="true">🎁</div>
+            <h3>Гибкие скидки и бонусы</h3>
+            <p>Специальные ценовые уровни, сезонные акции и бонусные программы для активных партнёров.</p>
+          </div>
+          <div class="term-card">
+            <div class="term-card__icon term-card__icon--grape" aria-hidden="true">🗓️</div>
+            <h3>Отсрочка платежа</h3>
+            <p>Индивидуальные финансовые условия и комфортная отсрочка платежа для постоянных клиентов ООО «ВК».</p>
+          </div>
+        </div>
+
+        <!-- Interactive B2B Calculator & Request Card -->
+        <div class="request-box" id="request">
+          <div class="request-box__info">
+            <span class="sticker-tag sticker-tag--lemon">📋 Быстрый старт</span>
+            <h3>Запросить оптовый прайс-лист и доступ в личный кабинет</h3>
+            <p>Выберите ориентировочный объём закупки и интересные бренды — наш менеджер отправит актуальный прайс и поможет зарегистрироваться в личном кабинете <strong>shop.vkltd.ru</strong>.</p>
+
+            <!-- Playful Order Volume Slider -->
+            <div class="tier-calculator">
+              <div class="tier-calculator__head">
+                <label for="order-slider">Планируемый заказ:</label>
+                <output id="order-amount" class="tier-amount">150 000 ₽</output>
+              </div>
+              <input type="range" id="order-slider" min="80000" max="1520000" step="20000" value="160000" class="candy-slider" />
+              <div class="tier-scale">
+                <span>80 000 ₽</span>
+                <span>800 000 ₽</span>
+                <span>1 520 000 ₽+</span>
+              </div>
+              <div class="tier-result" id="tier-result">
+                <span class="tier-result__badge">🍬 Сладкий партнёр</span>
+                <p>Базовый оптовый прайс + персональный менеджер + подборка топ-20 хитов для вашего региона!</p>
+              </div>
+            </div>
+
+            <div class="cabinet-callout">
+              <span>Уже закупаетесь у нас?</span>
+              <a href="http://shop.vkltd.ru/" target="_blank" rel="noopener noreferrer" class="btn btn--sky btn--sm">Войти в личный кабинет →</a>
+            </div>
+          </div>
+
+          <form class="request-form" id="price-form" novalidate>
+            <div class="form-group">
+              <label for="partner-name">Ваше имя или компания *</label>
+              <input type="text" id="partner-name" name="name" placeholder="Например: Анна, магазин «Сладкоежка»" required />
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="partner-phone">Телефон *</label>
+                <input type="tel" id="partner-phone" name="phone" placeholder="+7 (999) 000-00-00" required />
+              </div>
+              <div class="form-group">
+                <label for="partner-email">E-mail для прайса *</label>
+                <input type="email" id="partner-email" name="email" placeholder="partner@company.ru" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="partner-city">Город / регион доставки</label>
+              <input type="text" id="partner-city" name="city" placeholder="Москва, Казань, Алматы..." />
+            </div>
+            <div class="form-group">
+              <span class="form-label">Какие бренды и хиты интересны?</span>
+              <div class="brand-checkboxes" id="brand-checkboxes">
+                <!-- Populated dynamically by app.js -->
+              </div>
+            </div>
+
+            <div class="form-error" id="form-error" hidden></div>
+
+            <button type="submit" class="btn btn--pink btn--lg btn--full">
+              <span>🚀 Получить прайс-лист</span>
+            </button>
+            <p class="form-note">Работаем с юридическими лицами и ИП. Отвечаем в рабочие часы Пн–Пт с 9:00 до 18:00 МСК.</p>
+          </form>
+
+          <!-- Success State -->
+          <div class="request-success" id="request-success" hidden>
+            <div class="request-success__emoji">🎉🍬🎁</div>
+            <h3>Заявка сформирована!</h3>
+            <p id="success-summary"></p>
+            <div class="request-success__actions">
+              <a id="mailto-launch" href="mailto:info@vkltd.ru?subject=Запрос%20прайс-листа" class="btn btn--pink">✉️ Отправить письмо на info@vkltd.ru</a>
+              <a href="https://t.me/vksweetsb2b" target="_blank" rel="noopener noreferrer" class="btn btn--sky">✈️ Перейти в Telegram для партнёров</a>
+              <button type="button" class="btn btn--white btn--sm" id="reset-form-btn">Заполнить заново</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WAVY DIVIDER: Mint -> Cream Contacts -->
+    <div class="wave-divider" aria-hidden="true">
+      <svg viewBox="0 0 1440 90" preserveAspectRatio="none">
+        <rect width="1440" height="90" fill="#E9FCEB" />
+        <path d="M0,45 C140,85 280,5 420,45 C560,85 700,5 840,45 C980,85 1120,5 1260,45 C1350,70 1400,60 1440,45 L1440,90 L0,90 Z" fill="#FFF9F0" />
+        <path d="M0,45 C140,85 280,5 420,45 C560,85 700,5 840,45 C980,85 1120,5 1260,45 C1350,70 1400,60 1440,45" fill="none" stroke="#1F1A38" stroke-width="4" />
+      </svg>
+    </div>
+
+    <!-- CONTACTS & PARTNER CHANNELS -->
+    <section class="section section--cream" id="contacts">
+      <div class="container">
+        <div class="section-head">
+          <span class="sticker-tag sticker-tag--sky">💬 Всегда на связи</span>
+          <h2>Свяжитесь с командой ООО «ВК»</h2>
+          <p>Подписывайтесь на каналы для партнёров, чтобы первыми узнавать о новых детских хитах и акциях!</p>
+        </div>
+
+        <div class="contacts-grid">
+          <a href="tel:+79671029742" class="contact-card contact-card--sky">
+            <span class="contact-card__icon" aria-hidden="true">📞</span>
+            <span class="contact-card__meta">По телефону</span>
+            <strong class="contact-card__value">+7 (967) 102-97-42</strong>
+            <span class="contact-card__hint">Пн–Пт 9:00–18:00 МСК</span>
+          </a>
+
+          <a href="mailto:info@vkltd.ru?subject=Запрос%20прайс-листа" class="contact-card contact-card--pink">
+            <span class="contact-card__icon" aria-hidden="true">✉️</span>
+            <span class="contact-card__meta">Написать на e-mail</span>
+            <strong class="contact-card__value">INFO@VKLTD.RU</strong>
+            <span class="contact-card__hint">Также доступен office@vkltd.ru</span>
+          </a>
+
+          <a href="https://t.me/vksweetsb2b" target="_blank" rel="noopener noreferrer" class="contact-card contact-card--lemon">
+            <span class="contact-card__icon" aria-hidden="true">✈️</span>
+            <span class="contact-card__meta">Telegram-канал</span>
+            <strong class="contact-card__value">@vksweetsb2b</strong>
+            <span class="contact-card__hint">Новинки и акции для партнёров</span>
+          </a>
+
+          <a href="https://max.ru/join/W56LZals11nRNTJEURFlgiz0dzRg_q1gPwN6PYnZ0Lo" target="_blank" rel="noopener noreferrer" class="contact-card contact-card--grape">
+            <span class="contact-card__icon" aria-hidden="true">💬</span>
+            <span class="contact-card__meta">MAX-канал</span>
+            <strong class="contact-card__value">Канал для партнёров</strong>
+            <span class="contact-card__hint">Присоединиться в MAX</span>
+          </a>
+        </div>
+
+        <div class="hours-pill">
+          <span>⏰ Режим работы: <strong>Пн–Пт 9:00 – 18:00 по МСК</strong></span>
+          <span class="hours-pill__sep" aria-hidden="true">•</span>
+          <span>📍 г. Москва, Рязанский проспект, д. 8А, стр. 46</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- WAVY DIVIDER: Cream -> Berry Night Footer -->
+  <div class="wave-divider" aria-hidden="true">
+    <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
+      <rect width="1440" height="80" fill="#FFF9F0" />
+      <path d="M0,40 C180,80 360,0 540,40 C720,80 900,0 1080,40 C1260,80 1350,20 1440,40 L1440,80 L0,80 Z" fill="#1F1A38" />
+    </svg>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <span class="footer-logo__mark">ВК</span>
+          <div>
+            <strong>ООО «ВК» © 2026</strong>
+            <p>Детская радость • Игрушка и сладость!</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="#categories">Категории</a>
+        <a href="#brands">Бренды</a>
+        <a href="#hits">Хиты</a>
+        <a href="http://shop.vkltd.ru/" target="_blank" rel="noopener noreferrer">Личный кабинет</a>
+        <a href="mailto:info@vkltd.ru?subject=Письмо%20с%20сайта">Напишите нам</a>
+      </div>
+
+      <div class="footer-fun">
+        <button type="button" class="btn btn--lemon btn--sm" id="confetti-btn">🎉 Салют из конфет!</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BRAND DETAILS MODAL -->
+  <div class="modal-backdrop" id="brand-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Закрыть окно">✕</button>
+      <div class="modal-card__header" id="modal-header">
+        <span class="modal-emoji" id="modal-emoji" aria-hidden="true">🍬</span>
+        <div>
+          <span class="modal-tag" id="modal-tag"></span>
+          <h3 id="modal-title"></h3>
+        </div>
+      </div>
+      <p class="modal-desc" id="modal-desc"></p>
+      <div class="modal-highlights">
+        <h4>Почему дети обожают этот бренд:</h4>
+        <ul id="modal-list"></ul>
+      </div>
+      <div class="modal-flavors" id="modal-flavors"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn btn--pink" id="modal-add-btn">Запросить прайс на бренд 🎁</button>
+        <button type="button" class="btn btn--white" id="modal-cancel-btn">Закрыть</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
